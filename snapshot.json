@@ -1,0 +1,730 @@
+{
+  "rows": [
+    [
+      "Residence",
+      "Urban",
+      "Live births delivered in a facility",
+      66.3,
+      4355,
+      ""
+    ],
+    [
+      "Residence",
+      "Rural",
+      "Live births delivered in a facility",
+      29.1,
+      7052,
+      ""
+    ],
+    [
+      "State",
+      "FCT",
+      "Live births delivered in a facility",
+      81.3,
+      158,
+      ""
+    ],
+    [
+      "State",
+      "Benue",
+      "Live births delivered in a facility",
+      59.0,
+      221,
+      ""
+    ],
+    [
+      "State",
+      "Kogi",
+      "Live births delivered in a facility",
+      62.2,
+      179,
+      ""
+    ],
+    [
+      "State",
+      "Kwara",
+      "Live births delivered in a facility",
+      51.5,
+      178,
+      ""
+    ],
+    [
+      "State",
+      "Nasarawa",
+      "Live births delivered in a facility",
+      55.7,
+      265,
+      ""
+    ],
+    [
+      "State",
+      "Niger",
+      "Live births delivered in a facility",
+      30.2,
+      520,
+      ""
+    ],
+    [
+      "State",
+      "Plateau",
+      "Live births delivered in a facility",
+      45.7,
+      278,
+      ""
+    ],
+    [
+      "State",
+      "Adamawa",
+      "Live births delivered in a facility",
+      41.6,
+      288,
+      ""
+    ],
+    [
+      "State",
+      "Bauchi",
+      "Live births delivered in a facility",
+      31.1,
+      765,
+      ""
+    ],
+    [
+      "State",
+      "Borno",
+      "Live births delivered in a facility",
+      45.9,
+      451,
+      ""
+    ],
+    [
+      "State",
+      "Gombe",
+      "Live births delivered in a facility",
+      48.5,
+      216,
+      ""
+    ],
+    [
+      "State",
+      "Taraba",
+      "Live births delivered in a facility",
+      33.0,
+      234,
+      ""
+    ],
+    [
+      "State",
+      "Yobe",
+      "Live births delivered in a facility",
+      32.1,
+      393,
+      ""
+    ],
+    [
+      "State",
+      "Jigawa",
+      "Live births delivered in a facility",
+      21.4,
+      526,
+      ""
+    ],
+    [
+      "State",
+      "Kaduna",
+      "Live births delivered in a facility",
+      25.9,
+      881,
+      ""
+    ],
+    [
+      "State",
+      "Kano",
+      "Live births delivered in a facility",
+      32.7,
+      1173,
+      ""
+    ],
+    [
+      "State",
+      "Katsina",
+      "Live births delivered in a facility",
+      15.8,
+      671,
+      ""
+    ],
+    [
+      "State",
+      "Kebbi",
+      "Live births delivered in a facility",
+      8.8,
+      382,
+      ""
+    ],
+    [
+      "State",
+      "Sokoto",
+      "Live births delivered in a facility",
+      12.5,
+      414,
+      ""
+    ],
+    [
+      "State",
+      "Zamfara",
+      "Live births delivered in a facility",
+      15.3,
+      410,
+      ""
+    ],
+    [
+      "State",
+      "Abia",
+      "Live births delivered in a facility",
+      86.0,
+      89,
+      ""
+    ],
+    [
+      "State",
+      "Anambra",
+      "Live births delivered in a facility",
+      83.2,
+      160,
+      ""
+    ],
+    [
+      "State",
+      "Ebonyi",
+      "Live births delivered in a facility",
+      79.4,
+      260,
+      ""
+    ],
+    [
+      "State",
+      "Enugu",
+      "Live births delivered in a facility",
+      92.6,
+      104,
+      ""
+    ],
+    [
+      "State",
+      "Imo",
+      "Live births delivered in a facility",
+      97.0,
+      185,
+      ""
+    ],
+    [
+      "State",
+      "Akwa Ibom",
+      "Live births delivered in a facility",
+      38.6,
+      125,
+      ""
+    ],
+    [
+      "State",
+      "Bayelsa",
+      "Live births delivered in a facility",
+      46.1,
+      73,
+      ""
+    ],
+    [
+      "State",
+      "Cross River",
+      "Live births delivered in a facility",
+      58.8,
+      95,
+      ""
+    ],
+    [
+      "State",
+      "Delta",
+      "Live births delivered in a facility",
+      83.0,
+      219,
+      ""
+    ],
+    [
+      "State",
+      "Edo",
+      "Live births delivered in a facility",
+      90.9,
+      121,
+      ""
+    ],
+    [
+      "State",
+      "Rivers",
+      "Live births delivered in a facility",
+      56.9,
+      237,
+      ""
+    ],
+    [
+      "State",
+      "Ekiti",
+      "Live births delivered in a facility",
+      81.7,
+      57,
+      ""
+    ],
+    [
+      "State",
+      "Lagos",
+      "Live births delivered in a facility",
+      85.8,
+      313,
+      ""
+    ],
+    [
+      "State",
+      "Ogun",
+      "Live births delivered in a facility",
+      83.3,
+      279,
+      ""
+    ],
+    [
+      "State",
+      "Ondo",
+      "Live births delivered in a facility",
+      83.2,
+      104,
+      ""
+    ],
+    [
+      "State",
+      "Osun",
+      "Live births delivered in a facility",
+      86.7,
+      135,
+      ""
+    ],
+    [
+      "State",
+      "Oyo",
+      "Live births delivered in a facility",
+      75.0,
+      248,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Lowest",
+      "Live births delivered in a facility",
+      17.9,
+      2788,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Second",
+      "Live births delivered in a facility",
+      25.3,
+      2576,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Middle",
+      "Live births delivered in a facility",
+      41.5,
+      2245,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Fourth",
+      "Live births delivered in a facility",
+      63.6,
+      2050,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Highest",
+      "Live births delivered in a facility",
+      88.8,
+      1748,
+      ""
+    ],
+    [
+      "National",
+      "Total",
+      "Live births delivered in a facility",
+      43.3,
+      11407,
+      ""
+    ],
+    [
+      "Residence",
+      "Urban",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      47.7,
+      2043,
+      ""
+    ],
+    [
+      "Residence",
+      "Rural",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      33.8,
+      3078,
+      ""
+    ],
+    [
+      "State",
+      "FCT",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      45.6,
+      83,
+      ""
+    ],
+    [
+      "State",
+      "Benue",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      25.4,
+      100,
+      ""
+    ],
+    [
+      "State",
+      "Kogi",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      16.8,
+      77,
+      ""
+    ],
+    [
+      "State",
+      "Kwara",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      28.1,
+      81,
+      ""
+    ],
+    [
+      "State",
+      "Nasarawa",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      42.3,
+      114,
+      ""
+    ],
+    [
+      "State",
+      "Niger",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      28.3,
+      237,
+      ""
+    ],
+    [
+      "State",
+      "Plateau",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      25.3,
+      126,
+      ""
+    ],
+    [
+      "State",
+      "Adamawa",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      38.4,
+      117,
+      ""
+    ],
+    [
+      "State",
+      "Bauchi",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      51.4,
+      318,
+      ""
+    ],
+    [
+      "State",
+      "Borno",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      28.5,
+      194,
+      ""
+    ],
+    [
+      "State",
+      "Gombe",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      49.2,
+      95,
+      ""
+    ],
+    [
+      "State",
+      "Taraba",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      26.0,
+      101,
+      ""
+    ],
+    [
+      "State",
+      "Yobe",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      37.4,
+      181,
+      ""
+    ],
+    [
+      "State",
+      "Jigawa",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      56.9,
+      197,
+      ""
+    ],
+    [
+      "State",
+      "Kaduna",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      35.7,
+      368,
+      ""
+    ],
+    [
+      "State",
+      "Kano",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      35.8,
+      531,
+      ""
+    ],
+    [
+      "State",
+      "Katsina",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      45.3,
+      290,
+      ""
+    ],
+    [
+      "State",
+      "Kebbi",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      9.7,
+      167,
+      ""
+    ],
+    [
+      "State",
+      "Sokoto",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      8.4,
+      196,
+      ""
+    ],
+    [
+      "State",
+      "Zamfara",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      9.6,
+      199,
+      ""
+    ],
+    [
+      "State",
+      "Abia",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      38.0,
+      43,
+      ""
+    ],
+    [
+      "State",
+      "Anambra",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      48.7,
+      64,
+      ""
+    ],
+    [
+      "State",
+      "Ebonyi",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      57.9,
+      132,
+      ""
+    ],
+    [
+      "State",
+      "Enugu",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      51.8,
+      48,
+      ""
+    ],
+    [
+      "State",
+      "Imo",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      59.1,
+      84,
+      ""
+    ],
+    [
+      "State",
+      "Akwa Ibom",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      50.8,
+      59,
+      ""
+    ],
+    [
+      "State",
+      "Bayelsa",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      63.4,
+      34,
+      ""
+    ],
+    [
+      "State",
+      "Cross River",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      68.6,
+      43,
+      ""
+    ],
+    [
+      "State",
+      "Delta",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      68.1,
+      115,
+      ""
+    ],
+    [
+      "State",
+      "Edo",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      58.4,
+      56,
+      ""
+    ],
+    [
+      "State",
+      "Rivers",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      55.7,
+      118,
+      ""
+    ],
+    [
+      "State",
+      "Ekiti",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      56.6,
+      21,
+      "Caution: published small-sample estimate"
+    ],
+    [
+      "State",
+      "Lagos",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      66.1,
+      177,
+      ""
+    ],
+    [
+      "State",
+      "Ogun",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      51.4,
+      141,
+      ""
+    ],
+    [
+      "State",
+      "Ondo",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      50.9,
+      44,
+      ""
+    ],
+    [
+      "State",
+      "Osun",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      55.3,
+      64,
+      ""
+    ],
+    [
+      "State",
+      "Oyo",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      31.1,
+      105,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Lowest",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      27.9,
+      1213,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Second",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      28.5,
+      1138,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Middle",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      39.6,
+      967,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Fourth",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      46.1,
+      966,
+      ""
+    ],
+    [
+      "Wealth quintile",
+      "Highest",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      62.6,
+      838,
+      ""
+    ],
+    [
+      "National",
+      "Total",
+      "Fully vaccinated (basic antigens), age 12–23 months",
+      39.4,
+      5121,
+      ""
+    ]
+  ],
+  "sources": [
+    {
+      "url": "https://www.dhsprogram.com/pubs/pdf/FR395/FR395.pdf",
+      "sha256": "a64e7f6d5dbdff17cb371e2e320de985a142137d6d86b7bcb85b5e1cb019a16e"
+    }
+  ]
+}
